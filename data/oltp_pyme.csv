@@ -1,121 +1,272 @@
-﻿id,nombre,rubro,distrito,canal,alta,prueba,activacion,conversion,baja
-1,Librería de Carmen,Librería,San Miguel,Instagram,2026-07-01,2026-07-01,2026-07-01,2026-07-01,
-2,PYME 002,Comercio,Los Olivos,Gremios,2026-07-02,2026-07-02,2026-07-04,2026-07-06,
-3,PYME 003,Librería,San Isidro,TikTok,2026-07-03,2026-07-03,2026-07-05,2026-07-07,
-4,PYME 004,Papelería,Surco,Referidos,2026-07-04,2026-07-04,,,
-5,PYME 005,Comercio,Lima,Instagram,2026-07-05,,,,
-6,PYME 006,Librería,San Miguel,Gremios,2026-07-06,2026-07-06,2026-07-08,2026-07-10,
-7,PYME 007,Papelería,Los Olivos,TikTok,2026-07-07,2026-07-07,2026-07-09,,
-8,PYME 008,Comercio,San Isidro,Referidos,2026-07-01,2026-07-01,,,
-9,PYME 009,Librería,Surco,Instagram,2026-07-02,2026-07-02,2026-07-04,2026-07-06,
-10,PYME 010,Papelería,Lima,Gremios,2026-07-03,,,,
-11,PYME 011,Comercio,San Miguel,TikTok,2026-07-04,2026-07-04,2026-07-06,2026-07-08,
-12,PYME 012,Librería,Los Olivos,Referidos,2026-07-05,2026-07-05,,,
-13,PYME 013,Papelería,San Isidro,Instagram,2026-07-06,2026-07-06,2026-07-08,2026-07-10,
-14,PYME 014,Comercio,Surco,Gremios,2026-07-07,2026-07-07,2026-07-09,,
-15,PYME 015,Librería,Lima,TikTok,2026-07-01,,,,
-16,PYME 016,Papelería,San Miguel,Referidos,2026-07-02,2026-07-02,,,
-17,PYME 017,Comercio,Los Olivos,Instagram,2026-07-03,2026-07-03,2026-07-05,2026-07-07,2026-08-17
-18,PYME 018,Librería,San Isidro,Gremios,2026-07-04,2026-07-04,2026-07-06,2026-07-08,
-19,PYME 019,Papelería,Surco,TikTok,2026-07-05,2026-07-05,2026-07-07,2026-07-09,
-20,PYME 020,Comercio,Lima,Referidos,2026-07-06,,,,
-21,PYME 021,Librería,San Miguel,Instagram,2026-08-07,2026-08-07,2026-08-09,,
-22,PYME 022,Papelería,Los Olivos,Gremios,2026-08-01,2026-08-01,2026-08-03,2026-08-05,
-23,PYME 023,Comercio,San Isidro,TikTok,2026-08-02,2026-08-02,2026-08-04,2026-08-06,
-24,PYME 024,Librería,Surco,Referidos,2026-08-03,2026-08-03,,,
-25,PYME 025,Papelería,Lima,Instagram,2026-08-04,,,,
-26,PYME 026,Comercio,San Miguel,Gremios,2026-08-05,2026-08-05,2026-08-07,2026-08-09,
-27,PYME 027,Librería,Los Olivos,TikTok,2026-08-06,2026-08-06,2026-08-08,2026-08-10,
-28,PYME 028,Papelería,San Isidro,Referidos,2026-08-07,2026-08-07,,,
-29,PYME 029,Comercio,Surco,Instagram,2026-08-01,2026-08-01,2026-08-03,2026-08-05,
-30,PYME 030,Librería,Lima,Gremios,2026-08-02,,,,
-31,PYME 031,Papelería,San Miguel,TikTok,2026-08-03,2026-08-03,2026-08-05,2026-08-07,
-32,PYME 032,Comercio,Los Olivos,Referidos,2026-08-04,2026-08-04,,,
-33,PYME 033,Librería,San Isidro,Instagram,2026-08-05,2026-08-05,2026-08-07,2026-08-09,
-34,PYME 034,Papelería,Surco,Gremios,2026-08-06,2026-08-06,2026-08-08,2026-08-10,2026-09-20
-35,PYME 035,Comercio,Lima,TikTok,2026-08-07,,,,
-36,PYME 036,Librería,San Miguel,Referidos,2026-08-01,2026-08-01,,,
-37,PYME 037,Papelería,Los Olivos,Instagram,2026-08-02,2026-08-02,2026-08-04,2026-08-06,
-38,PYME 038,Comercio,San Isidro,Gremios,2026-08-03,2026-08-03,2026-08-05,2026-08-07,
-39,PYME 039,Librería,Surco,TikTok,2026-08-04,2026-08-04,2026-08-06,2026-08-08,
-40,PYME 040,Papelería,Lima,Referidos,2026-08-05,,,,
-41,PYME 041,Comercio,San Miguel,Instagram,2026-09-06,2026-09-06,2026-09-08,2026-09-10,
-42,PYME 042,Librería,Los Olivos,Gremios,2026-09-07,2026-09-07,2026-09-09,,
-43,PYME 043,Papelería,San Isidro,TikTok,2026-09-01,2026-09-01,2026-09-03,2026-09-05,
-44,PYME 044,Comercio,Surco,Referidos,2026-09-02,2026-09-02,,,
-45,PYME 045,Librería,Lima,Instagram,2026-09-03,,,,
-46,PYME 046,Papelería,San Miguel,Gremios,2026-09-04,2026-09-04,2026-09-06,2026-09-08,
-47,PYME 047,Comercio,Los Olivos,TikTok,2026-09-05,2026-09-05,2026-09-07,2026-09-09,
-48,PYME 048,Librería,San Isidro,Referidos,2026-09-06,2026-09-06,,,
-49,PYME 049,Papelería,Surco,Instagram,2026-09-07,2026-09-07,2026-09-09,,
-50,PYME 050,Comercio,Lima,Gremios,2026-09-01,,,,
-51,PYME 051,Librería,San Miguel,TikTok,2026-09-02,2026-09-02,2026-09-04,2026-09-06,2026-10-17
-52,PYME 052,Papelería,Los Olivos,Referidos,2026-09-03,2026-09-03,,,
-53,PYME 053,Comercio,San Isidro,Instagram,2026-09-04,2026-09-04,2026-09-06,2026-09-08,
-54,PYME 054,Librería,Surco,Gremios,2026-09-05,2026-09-05,2026-09-07,2026-09-09,
-55,PYME 055,Papelería,Lima,TikTok,2026-09-06,,,,
-56,PYME 056,Comercio,San Miguel,Referidos,2026-09-07,2026-09-07,,,
-57,PYME 057,Librería,Los Olivos,Instagram,2026-09-01,2026-09-01,2026-09-03,2026-09-05,
-58,PYME 058,Papelería,San Isidro,Gremios,2026-09-02,2026-09-02,2026-09-04,2026-09-06,
-59,PYME 059,Comercio,Surco,TikTok,2026-09-03,2026-09-03,2026-09-05,2026-09-07,
-60,PYME 060,Librería,Lima,Referidos,2026-09-04,,,,
-61,PYME 061,Papelería,San Miguel,Instagram,2026-10-05,2026-10-05,2026-10-07,2026-10-09,
-62,PYME 062,Comercio,Los Olivos,Gremios,2026-10-06,2026-10-06,2026-10-08,2026-10-10,
-63,PYME 063,Librería,San Isidro,TikTok,2026-10-07,2026-10-07,2026-10-09,,
-64,PYME 064,Papelería,Surco,Referidos,2026-10-01,2026-10-01,,,
-65,PYME 065,Comercio,Lima,Instagram,2026-10-02,,,,
-66,PYME 066,Librería,San Miguel,Gremios,2026-10-03,2026-10-03,2026-10-05,2026-10-07,
-67,PYME 067,Papelería,Los Olivos,TikTok,2026-10-04,2026-10-04,2026-10-06,2026-10-08,
-68,PYME 068,Comercio,San Isidro,Referidos,2026-10-05,2026-10-05,,,
-69,PYME 069,Librería,Surco,Instagram,2026-10-06,2026-10-06,2026-10-08,2026-10-10,
-70,PYME 070,Papelería,Lima,Gremios,2026-10-07,,,,
-71,PYME 071,Comercio,San Miguel,TikTok,2026-10-01,2026-10-01,2026-10-03,2026-10-05,
-72,PYME 072,Librería,Los Olivos,Referidos,2026-10-02,2026-10-02,,,
-73,PYME 073,Papelería,San Isidro,Instagram,2026-10-03,2026-10-03,2026-10-05,2026-10-07,
-74,PYME 074,Comercio,Surco,Gremios,2026-10-04,2026-10-04,2026-10-06,2026-10-08,
-75,PYME 075,Librería,Lima,TikTok,2026-10-05,,,,
-76,PYME 076,Papelería,San Miguel,Referidos,2026-10-06,2026-10-06,,,
-77,PYME 077,Comercio,Los Olivos,Instagram,2026-10-07,2026-10-07,2026-10-09,,
-78,PYME 078,Librería,San Isidro,Gremios,2026-10-01,2026-10-01,2026-10-03,2026-10-05,
-79,PYME 079,Papelería,Surco,TikTok,2026-10-02,2026-10-02,2026-10-04,2026-10-06,
-80,PYME 080,Comercio,Lima,Referidos,2026-10-03,,,,
-81,PYME 081,Librería,San Miguel,Instagram,2026-11-04,2026-11-04,2026-11-06,2026-11-08,
-82,PYME 082,Papelería,Los Olivos,Gremios,2026-11-05,2026-11-05,2026-11-07,2026-11-09,
-83,PYME 083,Comercio,San Isidro,TikTok,2026-11-06,2026-11-06,2026-11-08,2026-11-10,
-84,PYME 084,Librería,Surco,Referidos,2026-11-07,2026-11-07,,,
-85,PYME 085,Papelería,Lima,Instagram,2026-11-01,,,,
-86,PYME 086,Comercio,San Miguel,Gremios,2026-11-02,2026-11-02,2026-11-04,2026-11-06,
-87,PYME 087,Librería,Los Olivos,TikTok,2026-11-03,2026-11-03,2026-11-05,2026-11-07,
-88,PYME 088,Papelería,San Isidro,Referidos,2026-11-04,2026-11-04,,,
-89,PYME 089,Comercio,Surco,Instagram,2026-11-05,2026-11-05,2026-11-07,2026-11-09,
-90,PYME 090,Librería,Lima,Gremios,2026-11-06,,,,
-91,PYME 091,Papelería,San Miguel,TikTok,2026-11-07,2026-11-07,2026-11-09,,
-92,PYME 092,Comercio,Los Olivos,Referidos,2026-11-01,2026-11-01,,,
-93,PYME 093,Librería,San Isidro,Instagram,2026-11-02,2026-11-02,2026-11-04,2026-11-06,
-94,PYME 094,Papelería,Surco,Gremios,2026-11-03,2026-11-03,2026-11-05,2026-11-07,
-95,PYME 095,Comercio,Lima,TikTok,2026-11-04,,,,
-96,PYME 096,Librería,San Miguel,Referidos,2026-11-05,2026-11-05,,,
-97,PYME 097,Papelería,Los Olivos,Instagram,2026-11-06,2026-11-06,2026-11-08,2026-11-10,
-98,PYME 098,Comercio,San Isidro,Gremios,2026-11-07,2026-11-07,2026-11-09,,
-99,PYME 099,Librería,Surco,TikTok,2026-11-01,2026-11-01,2026-11-03,2026-11-05,
-100,PYME 100,Papelería,Lima,Referidos,2026-11-02,,,,
-101,PYME 101,Comercio,San Miguel,Instagram,2026-12-03,2026-12-03,2026-12-05,2026-12-07,
-102,PYME 102,Librería,Los Olivos,Gremios,2026-12-04,2026-12-04,2026-12-06,2026-12-08,
-103,PYME 103,Papelería,San Isidro,TikTok,2026-12-05,2026-12-05,2026-12-07,2026-12-09,
-104,PYME 104,Comercio,Surco,Referidos,2026-12-06,2026-12-06,,,
-105,PYME 105,Librería,Lima,Instagram,2026-12-07,,,,
-106,PYME 106,Papelería,San Miguel,Gremios,2026-12-01,2026-12-01,2026-12-03,2026-12-05,
-107,PYME 107,Comercio,Los Olivos,TikTok,2026-12-02,2026-12-02,2026-12-04,2026-12-06,
-108,PYME 108,Librería,San Isidro,Referidos,2026-12-03,2026-12-03,,,
-109,PYME 109,Papelería,Surco,Instagram,2026-12-04,2026-12-04,2026-12-06,2026-12-08,
-110,PYME 110,Comercio,Lima,Gremios,2026-12-05,,,,
-111,PYME 111,Librería,San Miguel,TikTok,2026-12-06,2026-12-06,2026-12-08,2026-12-10,
-112,PYME 112,Papelería,Los Olivos,Referidos,2026-12-07,2026-12-07,,,
-113,PYME 113,Comercio,San Isidro,Instagram,2026-12-01,2026-12-01,2026-12-03,2026-12-05,
-114,PYME 114,Librería,Surco,Gremios,2026-12-02,2026-12-02,2026-12-04,2026-12-06,
-115,PYME 115,Papelería,Lima,TikTok,2026-12-03,,,,
-116,PYME 116,Comercio,San Miguel,Referidos,2026-12-04,2026-12-04,,,
-117,PYME 117,Librería,Los Olivos,Instagram,2026-12-05,2026-12-05,2026-12-07,2026-12-09,
-118,PYME 118,Papelería,San Isidro,Gremios,2026-12-06,2026-12-06,2026-12-08,2026-12-10,
-119,PYME 119,Comercio,Surco,TikTok,2026-12-07,2026-12-07,2026-12-09,,
-120,PYME 120,Librería,Lima,Referidos,2026-12-01,,,,
+﻿id,nombre,rubro,distrito,canal,alta,prueba,activacion,conversion,baja,captura,motivo_baja,plan
+1,Librería de Carmen,Librería,San Martín de Porres,Gremios,2026-06-03,2026-06-03,2026-06-04,2026-06-17,,Código de convenio del gremio,,Plus
+2,Distribuidora San Francisco,Comercio,San Martín de Porres,Referidos,2026-06-08,2026-06-08,,,,Código de referido del cliente que recomienda,,Básico
+3,Librería Sumaq E.I.R.L.,Librería,San Miguel,Referidos,2026-06-13,2026-06-13,2026-06-14,2026-06-30,2026-08-14,Código de referido del cliente que recomienda,No logró usar el ERP (onboarding),Básico
+4,Bazar El Compás,Bazar,Los Olivos,Referidos,2026-06-08,2026-06-10,,,,Código de referido del cliente que recomienda,,Básico
+5,Librería y Bazar Bella Luz,Librería,San Martín de Porres,Instagram,2026-06-29,2026-07-01,2026-07-03,,,Enlace con UTM (utm_source=instagram),,Plus
+6,Papelería Mundo Escolar,Papelería,Santiago de Surco,Instagram,2026-06-05,,,,,Enlace con UTM (utm_source=instagram),,Plus
+7,Librería Yachay,Librería,Los Olivos,Instagram,2026-06-30,2026-07-01,,,,Enlace con UTM (utm_source=instagram),,Básico
+8,Distribuidora Señor de Luren,Comercio,San Miguel,Instagram,2026-06-10,2026-06-10,2026-06-11,2026-06-26,2026-10-26,Enlace con UTM (utm_source=instagram),Precio alto frente al uso,Básico
+9,Papelería La Familia,Papelería,San Juan de Lurigancho,Instagram,2026-06-20,,,,,Enlace con UTM (utm_source=instagram),,Básico
+10,Librería y Bazar Don Lucho S.A.C.,Librería,San Juan de Lurigancho,Instagram,2026-06-06,,,,,Enlace con UTM (utm_source=instagram),,Básico
+11,Inversiones Kusi,Comercio,San Miguel,Instagram,2026-06-29,2026-06-30,,,,Enlace con UTM (utm_source=instagram),,Básico
+12,Librería Virgen de Chapi,Librería,San Juan de Lurigancho,Instagram,2026-06-23,,,,,Enlace con UTM (utm_source=instagram),,Pro
+13,Bazar El Lápiz S.A.C.,Bazar,Cercado de Lima,Instagram,2026-06-09,,,,,Enlace con UTM (utm_source=instagram),,Plus
+14,Comercial Los Hermanos Flores S.A.C.,Comercio,Ate,Instagram,2026-06-03,2026-06-04,2026-06-05,2026-06-20,2026-09-14,Enlace con UTM (utm_source=instagram),No logró usar el ERP (onboarding),Plus
+15,Librería El Pionero E.I.R.L.,Librería,Villa El Salvador,Gremios,2026-06-21,2026-06-22,2026-06-24,2026-07-08,,Código de convenio del gremio,,Básico
+16,Inversiones El Aprendiz S.A.C.,Comercio,Los Olivos,Gremios,2026-06-02,2026-06-03,2026-06-04,2026-06-17,,Código de convenio del gremio,,Básico
+17,Librería El Progreso,Librería,San Miguel,Gremios,2026-06-15,2026-06-16,,,,Código de convenio del gremio,,Básico
+18,Librería Tahuantinsuyo S.A.C.,Librería,Santiago de Surco,Gremios,2026-06-30,2026-07-02,2026-07-05,2026-07-19,,Código de convenio del gremio,,Básico
+19,Librería y Bazar El Agustino,Librería,Villa El Salvador,Gremios,2026-06-04,2026-06-04,2026-06-07,,,Código de convenio del gremio,,Básico
+20,Papelería San Martín de Porres S.A.C.,Papelería,San Juan de Lurigancho,Gremios,2026-06-01,2026-06-01,2026-06-04,2026-06-18,,Código de convenio del gremio,,Plus
+21,Librería Condevilla,Librería,Cercado de Lima,Gremios,2026-06-25,2026-06-27,,,,Código de convenio del gremio,,Pro
+22,Inversiones El Sol Naciente E.I.R.L.,Comercio,Santiago de Surco,TikTok,2026-06-06,2026-06-07,2026-06-15,2026-06-21,,Enlace con UTM (utm_source=tiktok),,Plus
+23,Comercial El Progreso,Comercio,Cercado de Lima,TikTok,2026-06-18,2026-06-20,2026-06-22,,,Enlace con UTM (utm_source=tiktok),,Básico
+24,Bazar Tahuantinsuyo,Bazar,San Juan de Lurigancho,TikTok,2026-06-23,2026-06-25,2026-07-04,2026-07-12,,Enlace con UTM (utm_source=tiktok),,Básico
+25,Bazar Virgen de Fátima,Bazar,Santiago de Surco,TikTok,2026-06-21,,,,,Enlace con UTM (utm_source=tiktok),,Plus
+26,Inversiones Don Lucho,Comercio,Cercado de Lima,TikTok,2026-06-29,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+27,Inversiones Los Andes,Comercio,Villa El Salvador,TikTok,2026-06-13,2026-06-15,2026-06-17,2026-06-30,,Enlace con UTM (utm_source=tiktok),,Pro
+28,Comercial Ñawi,Comercio,San Miguel,TikTok,2026-06-11,2026-06-12,,,,Enlace con UTM (utm_source=tiktok),,Básico
+29,Inversiones Pukllay,Comercio,Santiago de Surco,TikTok,2026-06-07,,,,,Enlace con UTM (utm_source=tiktok),,Pro
+30,Librería Wiracocha,Librería,San Martín de Porres,TikTok,2026-06-12,2026-06-13,,,,Enlace con UTM (utm_source=tiktok),,Pro
+31,Librería Mangomarca,Librería,San Martín de Porres,Referidos,2026-07-27,2026-07-28,,,,Código de referido del cliente que recomienda,,Básico
+32,Distribuidora Tahuantinsuyo E.I.R.L.,Comercio,Comas,Referidos,2026-07-02,2026-07-02,2026-07-07,2026-07-18,,Código de referido del cliente que recomienda,,Básico
+33,Distribuidora La Amistad,Comercio,Ate,Referidos,2026-07-31,2026-07-31,2026-08-02,,,Código de referido del cliente que recomienda,,Plus
+34,Librería Sol de Oro,Librería,San Martín de Porres,Referidos,2026-07-30,2026-07-31,2026-08-08,2026-08-16,,Código de referido del cliente que recomienda,,Básico
+35,Papelería El Triunfo,Papelería,La Victoria,Referidos,2026-07-10,2026-07-10,2026-07-13,,,Código de referido del cliente que recomienda,,Plus
+36,Inversiones La Colmena,Comercio,San Miguel,Referidos,2026-07-31,2026-07-31,2026-08-02,,,Código de referido del cliente que recomienda,,Básico
+37,Papelería La Norteñita S.A.C.,Papelería,La Victoria,Referidos,2026-07-02,2026-07-03,,,,Código de referido del cliente que recomienda,,Pro
+38,Distribuidora Nuevo Horizonte S.A.C.,Comercio,San Juan de Lurigancho,Referidos,2026-07-28,,,,,Código de referido del cliente que recomienda,,Plus
+39,Comercial Mangomarca S.A.C.,Comercio,Los Olivos,Referidos,2026-07-22,2026-07-22,2026-07-23,2026-08-08,,Código de referido del cliente que recomienda,,Básico
+40,Bazar Las Américas S.A.C.,Bazar,La Victoria,Instagram,2026-07-01,2026-07-01,2026-07-02,2026-07-16,,Enlace con UTM (utm_source=instagram),,Básico
+41,Inversiones El Maestro E.I.R.L.,Comercio,Cercado de Lima,Instagram,2026-07-24,2026-07-26,,,,Enlace con UTM (utm_source=instagram),,Plus
+42,Papelería Familia Huamán,Papelería,Comas,Instagram,2026-07-02,2026-07-03,,,,Enlace con UTM (utm_source=instagram),,Plus
+43,Papelería Tía Meche,Papelería,Los Olivos,Instagram,2026-07-05,2026-07-06,,,,Enlace con UTM (utm_source=instagram),,Básico
+44,Distribuidora Don Julio E.I.R.L.,Comercio,Santiago de Surco,Instagram,2026-07-27,2026-07-28,,,,Enlace con UTM (utm_source=instagram),,Básico
+45,Papelería El Progreso,Papelería,Ate,Instagram,2026-07-22,2026-07-22,2026-07-26,2026-08-08,,Enlace con UTM (utm_source=instagram),,Pro
+46,Bazar La Cuadra E.I.R.L.,Bazar,Villa El Salvador,Instagram,2026-07-13,2026-07-14,2026-07-17,2026-07-29,2026-09-29,Enlace con UTM (utm_source=instagram),Precio alto frente al uso,Básico
+47,Librería y Bazar Señor de Luren E.I.R.L.,Librería,Los Olivos,Instagram,2026-07-21,2026-07-23,,,,Enlace con UTM (utm_source=instagram),,Básico
+48,Inversiones Huaycán S.A.C.,Comercio,Ate,Instagram,2026-07-24,2026-07-26,2026-07-28,2026-08-11,2026-11-27,Enlace con UTM (utm_source=instagram),No logró usar el ERP (onboarding),Pro
+49,Librería Tía Meche,Librería,Villa El Salvador,Instagram,2026-07-15,2026-07-16,2026-07-17,2026-08-01,,Enlace con UTM (utm_source=instagram),,Plus
+50,Inversiones Mercado Central E.I.R.L.,Comercio,Ate,Gremios,2026-07-17,2026-07-18,2026-07-19,2026-08-04,,Código de convenio del gremio,,Plus
+51,Inversiones Pachacútec,Comercio,Comas,Gremios,2026-07-22,2026-07-23,2026-07-26,2026-08-08,,Código de convenio del gremio,,Básico
+52,Librería y Bazar San Pedro E.I.R.L.,Librería,Comas,Gremios,2026-07-19,2026-07-20,2026-07-24,2026-08-04,,Código de convenio del gremio,,Plus
+53,Librería La Mochila,Librería,Cercado de Lima,Gremios,2026-07-05,2026-07-06,,,,Código de convenio del gremio,,Básico
+54,Bazar Las Lomas S.A.C.,Bazar,San Juan de Lurigancho,Gremios,2026-07-17,,,,,Código de convenio del gremio,,Básico
+55,Inversiones Nuevo Amanecer E.I.R.L.,Comercio,Los Olivos,Gremios,2026-07-24,2026-07-26,2026-07-30,,,Código de convenio del gremio,,Plus
+56,Librería y Bazar Tika,Librería,Villa El Salvador,Gremios,2026-07-14,2026-07-16,,,,Código de convenio del gremio,,Básico
+57,Librería Pro E.I.R.L.,Librería,Santiago de Surco,TikTok,2026-07-05,2026-07-05,2026-07-06,,,Enlace con UTM (utm_source=tiktok),,Básico
+58,Inversiones El Cuaderno S.A.C.,Comercio,San Martín de Porres,TikTok,2026-07-31,2026-08-01,2026-08-03,2026-08-18,,Enlace con UTM (utm_source=tiktok),,Plus
+59,Librería y Bazar El Maestro,Librería,San Juan de Lurigancho,TikTok,2026-07-02,2026-07-03,2026-07-06,2026-07-18,,Enlace con UTM (utm_source=tiktok),,Básico
+60,Librería La Norteñita,Librería,San Miguel,TikTok,2026-07-03,,,,,Enlace con UTM (utm_source=tiktok),,Pro
+61,Librería y Bazar El Crayón S.A.C.,Librería,San Miguel,TikTok,2026-07-26,2026-07-27,2026-07-29,2026-08-10,,Enlace con UTM (utm_source=tiktok),,Básico
+62,Papelería Ñawi,Papelería,San Juan de Lurigancho,TikTok,2026-07-20,2026-07-22,2026-07-24,2026-08-08,,Enlace con UTM (utm_source=tiktok),,Pro
+63,Comercial Arcoíris S.A.C.,Comercio,San Martín de Porres,TikTok,2026-07-09,2026-07-11,2026-07-13,2026-07-25,,Enlace con UTM (utm_source=tiktok),,Básico
+64,Papelería Pro,Papelería,San Juan de Lurigancho,Referidos,2026-08-06,2026-08-08,2026-08-17,2026-08-24,,Código de referido del cliente que recomienda,,Plus
+65,Librería y Bazar Huaycán,Librería,Santiago de Surco,Referidos,2026-08-10,,,,,Código de referido del cliente que recomienda,,Básico
+66,Papelería Santo Domingo E.I.R.L.,Papelería,Villa El Salvador,Instagram,2026-08-02,,,,,Enlace con UTM (utm_source=instagram),,Básico
+67,Distribuidora Virgen de Fátima S.A.C.,Comercio,San Martín de Porres,Instagram,2026-08-24,2026-08-26,2026-09-08,2026-09-11,,Enlace con UTM (utm_source=instagram),,Pro
+68,Papelería Kantu,Papelería,San Juan de Lurigancho,Instagram,2026-08-30,2026-08-30,2026-09-02,,,Enlace con UTM (utm_source=instagram),,Plus
+69,Bazar Los Útiles E.I.R.L.,Bazar,San Juan de Lurigancho,Instagram,2026-08-01,2026-08-01,,,,Enlace con UTM (utm_source=instagram),,Básico
+70,Distribuidora Nueva Era S.A.C.,Comercio,La Victoria,Instagram,2026-08-24,2026-08-25,,,,Enlace con UTM (utm_source=instagram),,Básico
+71,Papelería San Benito,Papelería,San Juan de Lurigancho,Instagram,2026-08-03,2026-08-04,,,,Enlace con UTM (utm_source=instagram),,Plus
+72,Bazar Rojas S.A.C.,Bazar,San Martín de Porres,Instagram,2026-08-21,2026-08-23,2026-09-01,,,Enlace con UTM (utm_source=instagram),,Básico
+73,Librería El Cuaderno E.I.R.L.,Librería,Santiago de Surco,Instagram,2026-08-18,,,,,Enlace con UTM (utm_source=instagram),,Básico
+74,Librería y Bazar Zárate,Librería,Comas,Instagram,2026-08-18,2026-08-19,2026-08-21,,,Enlace con UTM (utm_source=instagram),,Básico
+75,Comercial Doña Carmencita,Comercio,La Victoria,Instagram,2026-08-03,,,,,Enlace con UTM (utm_source=instagram),,Básico
+76,Inversiones Wayra,Comercio,Ate,Instagram,2026-08-22,,,,,Enlace con UTM (utm_source=instagram),,Básico
+77,Librería y Bazar El Norteño E.I.R.L.,Librería,La Victoria,Instagram,2026-08-26,2026-08-27,,,,Enlace con UTM (utm_source=instagram),,Básico
+78,Bazar Condevilla S.A.C.,Bazar,San Juan de Lurigancho,Instagram,2026-08-24,2026-08-25,2026-08-31,2026-09-11,,Enlace con UTM (utm_source=instagram),,Plus
+79,Inversiones El Paradero,Comercio,San Miguel,Instagram,2026-08-10,2026-08-11,2026-08-14,,,Enlace con UTM (utm_source=instagram),,Básico
+80,Bazar El Maestro,Bazar,Cercado de Lima,Instagram,2026-08-29,2026-08-31,2026-09-02,2026-09-16,,Enlace con UTM (utm_source=instagram),,Plus
+81,Distribuidora Collique E.I.R.L.,Comercio,San Miguel,Gremios,2026-08-24,2026-08-24,2026-08-24,2026-09-07,,Código de convenio del gremio,,Pro
+82,Papelería Santa Clara S.A.C.,Papelería,San Juan de Lurigancho,Gremios,2026-08-25,2026-08-25,2026-08-29,2026-09-08,,Código de convenio del gremio,,Plus
+83,Librería Puerto Rico,Librería,Santiago de Surco,Gremios,2026-08-26,,,,,Código de convenio del gremio,,Pro
+84,Distribuidora El Estudiante,Comercio,Cercado de Lima,Gremios,2026-08-31,,,,,Código de convenio del gremio,,Pro
+85,Distribuidora El Compás S.A.C.,Comercio,San Martín de Porres,Gremios,2026-08-26,2026-08-27,2026-08-28,2026-09-13,2026-11-13,Código de convenio del gremio,No logró usar el ERP (onboarding),Pro
+86,Papelería Doña Rosa,Papelería,San Miguel,Gremios,2026-08-09,2026-08-11,,,,Código de convenio del gremio,,Pro
+87,Distribuidora Los Útiles,Comercio,Santiago de Surco,TikTok,2026-08-24,2026-08-26,2026-09-06,2026-09-11,,Enlace con UTM (utm_source=tiktok),,Pro
+88,Inversiones San Felipe,Comercio,San Miguel,TikTok,2026-08-31,2026-09-02,,,,Enlace con UTM (utm_source=tiktok),,Básico
+89,Comercial Tika,Comercio,San Miguel,TikTok,2026-08-13,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+90,Papelería Santa Ana,Papelería,San Miguel,TikTok,2026-08-16,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+91,Inversiones Santo Domingo,Comercio,San Miguel,TikTok,2026-08-19,2026-08-20,2026-08-22,,,Enlace con UTM (utm_source=tiktok),,Plus
+92,Papelería Mi Estrella,Papelería,Comas,TikTok,2026-08-20,2026-08-22,2026-08-22,2026-09-07,,Enlace con UTM (utm_source=tiktok),,Básico
+93,Distribuidora Sol de Oro E.I.R.L.,Comercio,Villa El Salvador,TikTok,2026-08-14,2026-08-16,,,,Enlace con UTM (utm_source=tiktok),,Pro
+94,Bazar Los Ángeles,Bazar,Ate,TikTok,2026-08-02,,,,,Enlace con UTM (utm_source=tiktok),,Plus
+95,Librería y Bazar El Aprendiz S.A.C.,Librería,San Miguel,TikTok,2026-08-04,2026-08-06,2026-08-07,2026-08-22,,Enlace con UTM (utm_source=tiktok),,Básico
+96,Inversiones La Tiza,Comercio,San Miguel,TikTok,2026-08-27,2026-08-29,,,,Enlace con UTM (utm_source=tiktok),,Básico
+97,Librería y Bazar Inti E.I.R.L.,Librería,Cercado de Lima,Referidos,2026-09-14,,,,,Código de referido del cliente que recomienda,,Básico
+98,Librería y Bazar Ayacucho E.I.R.L.,Librería,San Martín de Porres,Referidos,2026-09-18,2026-09-18,2026-09-20,2026-10-04,,Código de referido del cliente que recomienda,,Básico
+99,Distribuidora La Molina Vieja S.A.C.,Comercio,San Juan de Lurigancho,Referidos,2026-09-02,2026-09-04,2026-09-06,2026-09-20,,Código de referido del cliente que recomienda,,Plus
+100,Librería y Bazar Mi Perú,Librería,La Victoria,Referidos,2026-09-28,2026-09-30,2026-10-05,2026-10-14,,Código de referido del cliente que recomienda,,Plus
+101,Distribuidora El Olivar,Comercio,Ate,Instagram,2026-09-21,2026-09-22,,,,Enlace con UTM (utm_source=instagram),,Plus
+102,Papelería Sol de Oro,Papelería,Ate,Instagram,2026-09-06,2026-09-08,,,,Enlace con UTM (utm_source=instagram),,Plus
+103,Bazar Mi Escuelita S.A.C.,Bazar,Ate,Instagram,2026-09-16,,,,,Enlace con UTM (utm_source=instagram),,Básico
+104,Comercial Ccori E.I.R.L.,Comercio,Santiago de Surco,Instagram,2026-09-21,,,,,Enlace con UTM (utm_source=instagram),,Pro
+105,Papelería La Tiza,Papelería,San Miguel,Instagram,2026-09-23,,,,,Enlace con UTM (utm_source=instagram),,Básico
+106,Librería y Bazar San Francisco,Librería,San Miguel,Instagram,2026-09-14,2026-09-16,2026-09-17,2026-10-02,,Enlace con UTM (utm_source=instagram),,Básico
+107,Librería y Bazar Ñawi,Librería,Santiago de Surco,Instagram,2026-09-03,2026-09-04,2026-09-06,2026-09-21,,Enlace con UTM (utm_source=instagram),,Básico
+108,Papelería Don Julio,Papelería,Ate,Instagram,2026-09-05,2026-09-06,,,,Enlace con UTM (utm_source=instagram),,Básico
+109,Inversiones Willay E.I.R.L.,Comercio,Santiago de Surco,Instagram,2026-09-26,2026-09-27,,,,Enlace con UTM (utm_source=instagram),,Básico
+110,Librería y Bazar Vista Alegre,Librería,Villa El Salvador,Instagram,2026-09-17,,,,,Enlace con UTM (utm_source=instagram),,Plus
+111,Bazar El Triunfo,Bazar,Los Olivos,Instagram,2026-09-29,,,,,Enlace con UTM (utm_source=instagram),,Básico
+112,Distribuidora Huancayo E.I.R.L.,Comercio,Santiago de Surco,Instagram,2026-09-01,2026-09-01,2026-09-03,,,Enlace con UTM (utm_source=instagram),,Básico
+113,Librería y Bazar Arcoíris E.I.R.L.,Librería,San Miguel,Instagram,2026-09-26,2026-09-27,2026-09-29,,,Enlace con UTM (utm_source=instagram),,Básico
+114,Librería y Bazar El Ingenio,Librería,San Martín de Porres,Instagram,2026-09-15,,,,,Enlace con UTM (utm_source=instagram),,Plus
+115,Librería Señor de los Milagros,Librería,La Victoria,Instagram,2026-09-10,2026-09-12,,,,Enlace con UTM (utm_source=instagram),,Plus
+116,Bazar El Agustino,Bazar,Los Olivos,Instagram,2026-09-27,,,,,Enlace con UTM (utm_source=instagram),,Básico
+117,Comercial Santa Clara,Comercio,La Victoria,Instagram,2026-09-29,,,,,Enlace con UTM (utm_source=instagram),,Básico
+118,Bazar El Recreo,Bazar,San Juan de Lurigancho,Instagram,2026-09-06,2026-09-06,,,,Enlace con UTM (utm_source=instagram),,Básico
+119,Librería y Bazar Nueva Era E.I.R.L.,Librería,San Miguel,Gremios,2026-09-26,2026-09-26,2026-09-28,2026-10-12,,Código de convenio del gremio,,Básico
+120,Papelería Santa Rita E.I.R.L.,Papelería,La Victoria,Gremios,2026-09-20,2026-09-22,2026-09-24,,,Código de convenio del gremio,,Pro
+121,Bazar Santo Domingo,Bazar,Villa El Salvador,Gremios,2026-09-11,2026-09-13,2026-09-17,2026-09-28,,Código de convenio del gremio,,Básico
+122,Papelería Arequipa,Papelería,Santiago de Surco,Gremios,2026-09-10,2026-09-10,,,,Código de convenio del gremio,,Plus
+123,Distribuidora Señor de los Milagros,Comercio,San Martín de Porres,Gremios,2026-09-10,2026-09-11,,,,Código de convenio del gremio,,Básico
+124,Librería Santa Isabel,Librería,Villa El Salvador,Gremios,2026-09-15,2026-09-16,2026-09-22,2026-10-02,2026-12-12,Código de convenio del gremio,Cerró o pausó su negocio,Pro
+125,Bazar Ñawi,Bazar,San Miguel,Gremios,2026-09-25,2026-09-25,,,,Código de convenio del gremio,,Plus
+126,Inversiones San Carlos,Comercio,Cercado de Lima,Gremios,2026-09-14,2026-09-15,2026-09-28,2026-09-30,,Código de convenio del gremio,,Básico
+127,Inversiones Mamani E.I.R.L.,Comercio,San Martín de Porres,Gremios,2026-09-28,2026-09-30,,,,Código de convenio del gremio,,Básico
+128,Bazar Las Orquídeas,Bazar,Villa El Salvador,Gremios,2026-09-15,2026-09-17,,,,Código de convenio del gremio,,Básico
+129,Papelería Ayacucho S.A.C.,Papelería,Comas,TikTok,2026-09-12,,,,,Enlace con UTM (utm_source=tiktok),,Plus
+130,Papelería El Maestro E.I.R.L.,Papelería,Santiago de Surco,TikTok,2026-09-30,2026-09-30,2026-10-01,2026-10-15,,Enlace con UTM (utm_source=tiktok),,Básico
+131,Papelería Pukllay S.A.C.,Papelería,San Martín de Porres,TikTok,2026-09-16,2026-09-18,,,,Enlace con UTM (utm_source=tiktok),,Básico
+132,Inversiones Las Palmeras,Comercio,Villa El Salvador,TikTok,2026-09-02,2026-09-03,2026-09-04,2026-09-19,,Enlace con UTM (utm_source=tiktok),,Plus
+133,Papelería Sagrado Corazón,Papelería,San Miguel,TikTok,2026-09-13,2026-09-14,2026-09-18,2026-09-30,2026-11-10,Enlace con UTM (utm_source=tiktok),Fallas de facturación electrónica,Básico
+134,Comercial Yachay,Comercio,Comas,TikTok,2026-09-30,2026-10-02,,,,Enlace con UTM (utm_source=tiktok),,Básico
+135,Distribuidora El Norteño,Comercio,San Miguel,TikTok,2026-09-15,2026-09-17,2026-09-19,,,Enlace con UTM (utm_source=tiktok),,Básico
+136,Distribuidora Rimay S.A.C.,Comercio,San Juan de Lurigancho,TikTok,2026-09-30,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+137,Librería Arequipa E.I.R.L.,Librería,Ate,TikTok,2026-09-02,,,,,Enlace con UTM (utm_source=tiktok),,Plus
+138,Inversiones El Pupitre S.A.C.,Comercio,Santiago de Surco,TikTok,2026-09-17,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+139,Librería Los Andes E.I.R.L.,Librería,Santiago de Surco,TikTok,2026-09-02,2026-09-03,2026-09-15,2026-09-19,,Enlace con UTM (utm_source=tiktok),,Básico
+140,Librería Jesús Nazareno,Librería,Santiago de Surco,Referidos,2026-10-08,2026-10-09,2026-10-12,2026-10-25,,Código de referido del cliente que recomienda,,Básico
+141,Inversiones Bella Luz,Comercio,Comas,Referidos,2026-10-22,2026-10-22,2026-10-24,2026-11-07,,Código de referido del cliente que recomienda,,Básico
+142,Distribuidora San Benito,Comercio,San Miguel,Referidos,2026-10-20,2026-10-20,2026-10-23,2026-11-05,,Código de referido del cliente que recomienda,,Pro
+143,Librería y Bazar Mercado Central,Librería,San Juan de Lurigancho,Referidos,2026-10-30,2026-11-01,2026-11-02,2026-11-17,,Código de referido del cliente que recomienda,,Plus
+144,Papelería La Estrella,Papelería,Ate,Referidos,2026-10-20,2026-10-22,2026-10-22,,,Código de referido del cliente que recomienda,,Plus
+145,Papelería Doña Carmencita,Papelería,La Victoria,Referidos,2026-10-01,,,,,Código de referido del cliente que recomienda,,Básico
+146,Comercial El Borrador,Comercio,San Miguel,Referidos,2026-10-05,2026-10-06,2026-10-11,2026-10-23,,Código de referido del cliente que recomienda,,Pro
+147,Comercial Tía Meche E.I.R.L.,Comercio,Cercado de Lima,Referidos,2026-10-26,,,,,Código de referido del cliente que recomienda,,Básico
+148,Distribuidora Allin,Comercio,Villa El Salvador,Referidos,2026-10-17,2026-10-19,2026-10-27,,,Código de referido del cliente que recomienda,,Plus
+149,Librería El Lápiz S.A.C.,Librería,San Juan de Lurigancho,Referidos,2026-10-21,2026-10-22,2026-10-26,2026-11-08,,Código de referido del cliente que recomienda,,Pro
+150,Comercial La Estrella,Comercio,Los Olivos,Referidos,2026-10-14,2026-10-16,,,,Código de referido del cliente que recomienda,,Pro
+151,Librería Santa Teresita,Librería,Ate,Referidos,2026-10-26,2026-10-28,2026-11-02,2026-11-13,,Código de referido del cliente que recomienda,,Básico
+152,Bazar Pukllay,Bazar,Villa El Salvador,Referidos,2026-10-10,2026-10-11,,,,Código de referido del cliente que recomienda,,Básico
+153,Librería Machu Picchu E.I.R.L.,Librería,San Juan de Lurigancho,Referidos,2026-10-11,2026-10-12,2026-10-15,2026-10-26,,Código de referido del cliente que recomienda,,Pro
+154,Papelería Señor de los Milagros,Papelería,San Juan de Lurigancho,Instagram,2026-10-31,,,,,Enlace con UTM (utm_source=instagram),,Básico
+155,Papelería El Cuaderno S.A.C.,Papelería,Villa El Salvador,Instagram,2026-10-15,,,,,Enlace con UTM (utm_source=instagram),,Básico
+156,Comercial San Pedro,Comercio,Comas,Instagram,2026-10-19,2026-10-21,,,,Enlace con UTM (utm_source=instagram),,Básico
+157,Comercial Virgen de Chapi,Comercio,La Victoria,Instagram,2026-10-28,,,,,Enlace con UTM (utm_source=instagram),,Plus
+158,Inversiones Señora Juana S.A.C.,Comercio,Santiago de Surco,Instagram,2026-10-06,2026-10-06,2026-10-08,2026-10-23,,Enlace con UTM (utm_source=instagram),,Básico
+159,Librería Mamani,Librería,La Victoria,Instagram,2026-10-01,2026-10-02,,,,Enlace con UTM (utm_source=instagram),,Básico
+160,Bazar La Norteñita E.I.R.L.,Bazar,Comas,Instagram,2026-10-03,2026-10-05,,,,Enlace con UTM (utm_source=instagram),,Básico
+161,Papelería Rayito de Sol,Papelería,Los Olivos,Instagram,2026-10-04,2026-10-06,2026-10-06,,,Enlace con UTM (utm_source=instagram),,Básico
+162,Comercial El Escolar,Comercio,Cercado de Lima,Instagram,2026-10-15,,,,,Enlace con UTM (utm_source=instagram),,Plus
+163,Comercial Las Américas E.I.R.L.,Comercio,San Miguel,Instagram,2026-10-19,,,,,Enlace con UTM (utm_source=instagram),,Pro
+164,Comercial Plaza Norte,Comercio,La Victoria,Instagram,2026-10-29,,,,,Enlace con UTM (utm_source=instagram),,Básico
+165,Papelería Bella Luz S.A.C.,Papelería,Comas,Instagram,2026-10-27,,,,,Enlace con UTM (utm_source=instagram),,Básico
+166,Bazar El Saber,Bazar,La Victoria,Instagram,2026-10-14,2026-10-16,2026-10-16,2026-10-31,,Enlace con UTM (utm_source=instagram),,Plus
+167,Bazar Santa Mónica,Bazar,San Juan de Lurigancho,Instagram,2026-10-17,2026-10-17,,,,Enlace con UTM (utm_source=instagram),,Plus
+168,Librería Los Jazmines,Librería,Santiago de Surco,Instagram,2026-10-25,2026-10-25,,,,Enlace con UTM (utm_source=instagram),,Plus
+169,Distribuidora La Mochila S.A.C.,Comercio,La Victoria,Gremios,2026-10-19,2026-10-19,2026-10-20,2026-11-05,,Código de convenio del gremio,,Básico
+170,Librería Sagrado Corazón,Librería,San Juan de Lurigancho,Gremios,2026-10-24,2026-10-24,2026-10-28,2026-11-10,,Código de convenio del gremio,,Plus
+171,Bazar Papelito S.A.C.,Bazar,Santiago de Surco,Gremios,2026-10-04,,,,,Código de convenio del gremio,,Básico
+172,Librería Pachacútec,Librería,Cercado de Lima,Gremios,2026-10-16,2026-10-18,,,,Código de convenio del gremio,,Básico
+173,Librería La Regla S.A.C.,Librería,Ate,Gremios,2026-10-29,2026-10-31,,,,Código de convenio del gremio,,Básico
+174,Papelería Las Gardenias S.A.C.,Papelería,San Martín de Porres,Gremios,2026-10-30,2026-10-30,2026-11-04,2026-11-14,,Código de convenio del gremio,,Plus
+175,Comercial Vista Alegre,Comercio,San Juan de Lurigancho,Gremios,2026-10-04,2026-10-04,2026-10-07,,,Código de convenio del gremio,,Plus
+176,Bazar La Mochila S.A.C.,Bazar,Ate,Gremios,2026-10-23,2026-10-25,2026-11-01,,,Código de convenio del gremio,,Básico
+177,Distribuidora Ayacucho E.I.R.L.,Comercio,Comas,Gremios,2026-10-06,2026-10-06,2026-10-08,,,Código de convenio del gremio,,Pro
+178,Papelería El Aprendiz,Papelería,San Juan de Lurigancho,Gremios,2026-10-12,2026-10-12,2026-10-12,2026-10-26,,Código de convenio del gremio,,Básico
+179,Papelería El Estudiante E.I.R.L.,Papelería,Los Olivos,Gremios,2026-10-11,2026-10-12,2026-10-16,2026-10-28,,Código de convenio del gremio,,Plus
+180,Distribuidora Buena Vista E.I.R.L.,Comercio,Villa El Salvador,Gremios,2026-10-08,2026-10-10,2026-10-20,2026-10-27,,Código de convenio del gremio,,Básico
+181,Librería La Familia S.A.C.,Librería,Comas,TikTok,2026-10-02,2026-10-03,2026-10-07,2026-10-20,,Enlace con UTM (utm_source=tiktok),,Básico
+182,Papelería Condevilla,Papelería,Villa El Salvador,TikTok,2026-10-28,2026-10-29,2026-10-31,2026-11-14,,Enlace con UTM (utm_source=tiktok),,Básico
+183,Bazar El Olivar S.A.C.,Bazar,La Victoria,TikTok,2026-10-10,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+184,Inversiones Virgen de la Puerta E.I.R.L.,Comercio,Villa El Salvador,TikTok,2026-10-20,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+185,Papelería Plaza Norte,Papelería,Ate,TikTok,2026-10-19,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+186,Librería Kantu S.A.C.,Librería,Comas,TikTok,2026-10-24,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+187,Inversiones Mi Estrella E.I.R.L.,Comercio,Santiago de Surco,TikTok,2026-10-22,2026-10-24,,,,Enlace con UTM (utm_source=tiktok),,Plus
+188,Librería La Estrella,Librería,San Martín de Porres,TikTok,2026-10-24,,,,,Enlace con UTM (utm_source=tiktok),,Plus
+189,Librería y Bazar El Buen Pastor E.I.R.L.,Librería,Santiago de Surco,TikTok,2026-10-05,2026-10-06,2026-10-10,2026-10-22,,Enlace con UTM (utm_source=tiktok),,Pro
+190,Librería La Económica E.I.R.L.,Librería,Comas,Referidos,2026-11-05,,,,,Código de referido del cliente que recomienda,,Básico
+191,Inversiones Zapallal,Comercio,Los Olivos,Referidos,2026-11-20,2026-11-21,2026-11-24,2026-12-08,,Código de referido del cliente que recomienda,,Plus
+192,Librería y Bazar Mi Estrella,Librería,San Juan de Lurigancho,Referidos,2026-11-10,2026-11-10,2026-11-11,,,Código de referido del cliente que recomienda,,Plus
+193,Comercial Arequipa,Comercio,Cercado de Lima,Referidos,2026-11-04,,,,,Código de referido del cliente que recomienda,,Básico
+194,Inversiones Hermanos Quispe,Comercio,Comas,Referidos,2026-11-10,2026-11-11,2026-11-14,2026-11-28,,Código de referido del cliente que recomienda,,Básico
+195,Librería El Recreo,Librería,Los Olivos,Referidos,2026-11-04,2026-11-04,2026-11-07,,,Código de referido del cliente que recomienda,,Plus
+196,Librería y Bazar El Triunfo E.I.R.L.,Librería,Cercado de Lima,Referidos,2026-11-19,2026-11-20,2026-11-21,,,Código de referido del cliente que recomienda,,Básico
+197,Librería y Bazar El Escolar,Librería,Villa El Salvador,Referidos,2026-11-01,2026-11-02,,,,Código de referido del cliente que recomienda,,Plus
+198,Librería y Bazar Las Gardenias S.A.C.,Librería,Santiago de Surco,Referidos,2026-11-19,2026-11-20,2026-11-21,2026-12-07,,Código de referido del cliente que recomienda,,Básico
+199,Comercial La Primavera S.A.C.,Comercio,Comas,Referidos,2026-11-04,,,,,Código de referido del cliente que recomienda,,Básico
+200,Distribuidora Mi Escuelita E.I.R.L.,Comercio,Comas,Referidos,2026-11-06,2026-11-07,2026-11-09,2026-11-23,,Código de referido del cliente que recomienda,,Básico
+201,Bazar Los Andes E.I.R.L.,Bazar,La Victoria,Referidos,2026-11-11,,,,,Código de referido del cliente que recomienda,,Básico
+202,Librería Illari,Librería,La Victoria,Referidos,2026-11-30,2026-12-02,2026-12-09,,,Código de referido del cliente que recomienda,,Básico
+203,Papelería El Pupitre,Papelería,Cercado de Lima,Referidos,2026-11-23,2026-11-24,2026-12-02,2026-12-11,,Código de referido del cliente que recomienda,,Pro
+204,Papelería El Borrador,Papelería,San Martín de Porres,Referidos,2026-11-14,2026-11-16,2026-11-19,2026-12-03,,Código de referido del cliente que recomienda,,Pro
+205,Distribuidora Los Jazmines,Comercio,San Juan de Lurigancho,Referidos,2026-11-07,2026-11-08,,,,Código de referido del cliente que recomienda,,Básico
+206,Inversiones San José,Comercio,Ate,Instagram,2026-11-23,,,,,Enlace con UTM (utm_source=instagram),,Plus
+207,Inversiones Illari,Comercio,San Miguel,Instagram,2026-11-01,2026-11-01,,,,Enlace con UTM (utm_source=instagram),,Plus
+208,Librería y Bazar La Amistad,Librería,San Juan de Lurigancho,Instagram,2026-11-01,2026-11-03,,,,Enlace con UTM (utm_source=instagram),,Básico
+209,Bazar Mundo Escolar,Bazar,Los Olivos,Instagram,2026-11-12,2026-11-12,2026-11-16,,,Enlace con UTM (utm_source=instagram),,Básico
+210,Inversiones Familia Huamán S.A.C.,Comercio,Comas,Instagram,2026-11-26,2026-11-27,2026-11-30,2026-12-11,,Enlace con UTM (utm_source=instagram),,Plus
+211,Librería Las Flores,Librería,San Juan de Lurigancho,Instagram,2026-11-23,2026-11-24,,,,Enlace con UTM (utm_source=instagram),,Plus
+212,Papelería Nuevo Amanecer,Papelería,Comas,Instagram,2026-11-26,2026-11-28,,,,Enlace con UTM (utm_source=instagram),,Plus
+213,Papelería Mercado Central,Papelería,Santiago de Surco,Instagram,2026-11-12,,,,,Enlace con UTM (utm_source=instagram),,Pro
+214,Librería Santa Mónica E.I.R.L.,Librería,Santiago de Surco,Instagram,2026-11-21,2026-11-22,,,,Enlace con UTM (utm_source=instagram),,Plus
+215,Comercial El Triunfo,Comercio,Los Olivos,Instagram,2026-11-26,2026-11-26,,,,Enlace con UTM (utm_source=instagram),,Pro
+216,Librería Cusco,Librería,Comas,Instagram,2026-11-23,,,,,Enlace con UTM (utm_source=instagram),,Plus
+217,Comercial La Pizarra,Comercio,San Miguel,Instagram,2026-11-20,,,,,Enlace con UTM (utm_source=instagram),,Plus
+218,Inversiones El Alumno E.I.R.L.,Comercio,San Juan de Lurigancho,Instagram,2026-11-25,2026-11-25,2026-11-28,,,Enlace con UTM (utm_source=instagram),,Pro
+219,Papelería Virgen de la Puerta,Papelería,San Juan de Lurigancho,Instagram,2026-11-04,2026-11-06,,,,Enlace con UTM (utm_source=instagram),,Básico
+220,Distribuidora Sagrado Corazón,Comercio,San Miguel,Instagram,2026-11-24,2026-11-26,,,,Enlace con UTM (utm_source=instagram),,Pro
+221,Papelería Los Hermanos Flores S.A.C.,Papelería,La Victoria,Instagram,2026-11-03,,,,,Enlace con UTM (utm_source=instagram),,Básico
+222,Librería El Paradero,Librería,Los Olivos,Gremios,2026-11-18,2026-11-20,2026-11-21,,,Código de convenio del gremio,,Pro
+223,Comercial El Recreo,Comercio,San Juan de Lurigancho,Gremios,2026-11-30,2026-12-02,2026-12-02,,,Código de convenio del gremio,,Básico
+224,Comercial Santa Isabel,Comercio,Ate,Gremios,2026-11-21,2026-11-21,,,,Código de convenio del gremio,,Plus
+225,Bazar La Molina Vieja,Bazar,Los Olivos,Gremios,2026-11-13,2026-11-15,2026-11-17,2026-12-01,,Código de convenio del gremio,,Plus
+226,Bazar Los Jazmines S.A.C.,Bazar,Villa El Salvador,Gremios,2026-11-05,2026-11-06,2026-11-10,2026-11-20,,Código de convenio del gremio,,Básico
+227,Inversiones Doña Rosa,Comercio,San Miguel,Gremios,2026-11-27,,,,,Código de convenio del gremio,,Plus
+228,Bazar Sumaq S.A.C.,Bazar,San Juan de Lurigancho,Gremios,2026-11-16,2026-11-18,,,,Código de convenio del gremio,,Básico
+229,Papelería Tahuantinsuyo,Papelería,San Martín de Porres,Gremios,2026-11-15,2026-11-16,,,,Código de convenio del gremio,,Básico
+230,Inversiones La Unión,Comercio,San Martín de Porres,Gremios,2026-11-03,2026-11-03,2026-11-03,2026-11-17,,Código de convenio del gremio,,Básico
+231,Distribuidora Los Ángeles,Comercio,Comas,TikTok,2026-11-15,2026-11-17,,,,Enlace con UTM (utm_source=tiktok),,Básico
+232,Papelería San Francisco S.A.C.,Papelería,Santiago de Surco,TikTok,2026-11-06,2026-11-08,,,,Enlace con UTM (utm_source=tiktok),,Plus
+233,Bazar Huancayo E.I.R.L.,Bazar,Comas,TikTok,2026-11-27,2026-11-29,,,,Enlace con UTM (utm_source=tiktok),,Básico
+234,Comercial Condevilla S.A.C.,Comercio,Villa El Salvador,TikTok,2026-11-17,2026-11-17,2026-11-18,2026-12-02,,Enlace con UTM (utm_source=tiktok),,Pro
+235,Librería Santo Domingo E.I.R.L.,Librería,San Juan de Lurigancho,TikTok,2026-11-14,2026-11-14,,,,Enlace con UTM (utm_source=tiktok),,Básico
+236,Distribuidora Mundo Escolar,Comercio,Comas,TikTok,2026-11-15,2026-11-17,2026-11-20,2026-12-04,,Enlace con UTM (utm_source=tiktok),,Básico
+237,Bazar San Martín de Porres,Bazar,La Victoria,TikTok,2026-11-15,2026-11-15,2026-11-16,2026-11-29,,Enlace con UTM (utm_source=tiktok),,Básico
+238,Librería San Mateo S.A.C.,Librería,Santiago de Surco,TikTok,2026-11-08,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+239,Comercial Machu Picchu S.A.C.,Comercio,San Miguel,TikTok,2026-11-06,,,,,Enlace con UTM (utm_source=tiktok),,Plus
+240,Distribuidora Zárate S.A.C.,Comercio,Villa El Salvador,TikTok,2026-11-08,2026-11-08,2026-11-09,,,Enlace con UTM (utm_source=tiktok),,Básico
+241,Distribuidora Sumaq,Comercio,San Juan de Lurigancho,TikTok,2026-11-23,2026-11-23,,,,Enlace con UTM (utm_source=tiktok),,Plus
+242,Librería y Bazar Rojas,Librería,Cercado de Lima,TikTok,2026-11-01,2026-11-02,2026-11-05,2026-11-16,,Enlace con UTM (utm_source=tiktok),,Básico
+243,Librería y Bazar Don Bosco E.I.R.L.,Librería,Ate,Referidos,2026-12-04,2026-12-06,,,,Código de referido del cliente que recomienda,,Básico
+247,Papelería Cusco,Papelería,San Miguel,Referidos,2026-12-12,2026-12-12,,,,Código de referido del cliente que recomienda,,Plus
+252,Papelería Willay,Papelería,Villa El Salvador,Instagram,2026-12-06,2026-12-06,,,,Enlace con UTM (utm_source=instagram),,Básico
+253,Comercial Mi Cole,Comercio,San Martín de Porres,Instagram,2026-12-11,2026-12-11,,,,Enlace con UTM (utm_source=instagram),,Básico
+254,Inversiones Corazón de Jesús,Comercio,San Martín de Porres,Instagram,2026-12-10,2026-12-11,,,,Enlace con UTM (utm_source=instagram),,Plus
+255,Librería San Benito E.I.R.L.,Librería,Comas,Instagram,2026-12-07,2026-12-08,,,,Enlace con UTM (utm_source=instagram),,Básico
+256,Bazar Santa Isabel,Bazar,Santiago de Surco,Instagram,2026-12-11,,,,,Enlace con UTM (utm_source=instagram),,Básico
+261,Librería San Felipe,Librería,La Victoria,Instagram,2026-12-07,2026-12-08,,,,Enlace con UTM (utm_source=instagram),,Básico
+265,Bazar Santa Ana,Bazar,Comas,Instagram,2026-12-06,,,,,Enlace con UTM (utm_source=instagram),,Básico
+267,Librería Los Hermanos Flores E.I.R.L.,Librería,Ate,Instagram,2026-12-12,,,,,Enlace con UTM (utm_source=instagram),,Plus
+268,Bazar El Ingenio,Bazar,San Miguel,Instagram,2026-12-05,2026-12-06,2026-12-08,,,Enlace con UTM (utm_source=instagram),,Básico
+269,Bazar Allin E.I.R.L.,Bazar,San Martín de Porres,Instagram,2026-12-07,2026-12-07,2026-12-09,,,Enlace con UTM (utm_source=instagram),,Básico
+270,Distribuidora Santa Mónica S.A.C.,Comercio,San Miguel,Instagram,2026-12-07,2026-12-08,2026-12-09,,,Enlace con UTM (utm_source=instagram),,Plus
+271,Bazar Pachacútec E.I.R.L.,Bazar,Villa El Salvador,Instagram,2026-12-08,,,,,Enlace con UTM (utm_source=instagram),,Plus
+273,Librería y Bazar Mis Útiles,Librería,San Juan de Lurigancho,Gremios,2026-12-02,2026-12-02,2026-12-03,,,Código de convenio del gremio,,Básico
+274,Comercial La Familia E.I.R.L.,Comercio,Cercado de Lima,Gremios,2026-12-01,2026-12-01,2026-12-02,,,Código de convenio del gremio,,Básico
+276,Papelería Rojas E.I.R.L.,Papelería,Cercado de Lima,Gremios,2026-12-05,2026-12-06,2026-12-07,,,Código de convenio del gremio,,Básico
+277,Librería y Bazar La Colmena,Librería,Los Olivos,Gremios,2026-12-01,2026-12-03,2026-12-10,,,Código de convenio del gremio,,Básico
+282,Distribuidora El Lápiz,Comercio,Cercado de Lima,Gremios,2026-12-07,2026-12-07,2026-12-12,,,Código de convenio del gremio,,Básico
+285,Bazar Wiracocha E.I.R.L.,Bazar,Santiago de Surco,TikTok,2026-12-09,2026-12-10,2026-12-11,,,Enlace con UTM (utm_source=tiktok),,Plus
+286,Bazar Ayacucho,Bazar,San Miguel,TikTok,2026-12-04,2026-12-06,2026-12-10,,,Enlace con UTM (utm_source=tiktok),,Básico
+287,Bazar Señor de Luren,Bazar,San Juan de Lurigancho,TikTok,2026-12-10,2026-12-11,,,,Enlace con UTM (utm_source=tiktok),,Básico
+289,Distribuidora La Cuadra S.A.C.,Comercio,Ate,TikTok,2026-12-06,2026-12-07,2026-12-08,,,Enlace con UTM (utm_source=tiktok),,Básico
+290,Librería Los Pinos,Librería,Villa El Salvador,TikTok,2026-12-02,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+291,Papelería Mi Perú S.A.C.,Papelería,La Victoria,TikTok,2026-12-06,2026-12-07,2026-12-09,,,Enlace con UTM (utm_source=tiktok),,Básico
+296,Comercial Wiracocha S.A.C.,Comercio,San Juan de Lurigancho,TikTok,2026-12-12,,,,,Enlace con UTM (utm_source=tiktok),,Básico
+297,Bazar El Estudiante,Bazar,Ate,TikTok,2026-12-06,2026-12-06,2026-12-07,,,Enlace con UTM (utm_source=tiktok),,Básico
+298,Librería y Bazar Las Américas,Librería,Santiago de Surco,TikTok,2026-12-07,2026-12-08,2026-12-11,,,Enlace con UTM (utm_source=tiktok),,Básico
+299,Bazar Huaycán E.I.R.L.,Bazar,San Miguel,TikTok,2026-12-02,,,,,Enlace con UTM (utm_source=tiktok),,Básico

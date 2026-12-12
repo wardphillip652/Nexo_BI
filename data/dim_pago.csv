@@ -1,5 +1,7 @@
 ﻿id,nombre
-1,Sin confirmar
-2,Transferencia
+1,Yape
+2,Plin
 3,Efectivo
-4,Yape
+4,Transferencia
+5,Tarjeta
+6,Sin confirmar

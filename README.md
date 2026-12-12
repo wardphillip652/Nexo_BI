@@ -15,10 +15,21 @@ La startup vende un ERP ligero por suscripción a PYMEs. Nexo BI es su **Busines
 
 Ejemplos de recomendaciones que genera con los datos de demostración:
 
-- **Canales:** "Referidos invirtió S/ 461 sin nuevas PYMEs de pago → reasignar hacia TikTok (CAC S/ 51)".
-- **Punto de equilibrio:** "59 PYMEs facturadas; se necesitan 250 para cubrir S/ 8,000 de costo fijo".
+- **Canales:** "Instagram: S/ 1,290 invertidos sin nuevas PYMEs de pago → reasignar hacia Referidos (CAC S/ 49)".
+- **Punto de equilibrio:** "71 PYMEs facturadas; con un margen de S/ 35 por PYME se necesitan 229 para cubrir S/ 8,000 de costo fijo".
 - **Retención:** lista de clientes en riesgo (sin pedidos en 30 días, NPS detractor, ticket no resuelto) con la acción sugerida.
 - **Calidad:** "0 despachos sin pago: el candado del ERP cumple la propuesta de valor".
+
+**Drill-down a la causa principal** (datos de demostración, 6 meses hasta noviembre de 2026):
+
+| KPI que no gusta (nov.) | Desglose | Registros concretos | Causa principal |
+|---|---|---|---|
+| FCR 72,9 % (meta 80 %) | Categoría de ticket | 36 tickets con recontacto | Facturación electrónica (23 de 36) |
+| NPS 28,9 (meta 50) | Último ticket del cliente | 11 detractores | Facturación electrónica (5 de 11) |
+| Instagram sin pagos en noviembre | Canal → etapa del embudo | 84 prospectos de Instagram | No se activan o no inician la prueba (59 de 69) |
+| Churn 5,4 % (meta ≤ 4 %) | Motivo de baja | 7 bajas con señales previas | No logró usar el ERP (4 de 7) |
+
+**¿Cómo sabemos el canal?** Cada prospecto deja una huella al registrarse: UTM del enlace (Instagram, TikTok), código de referido o código del gremio; si no hay huella, la pregunta «¿Cómo nos conociste?». El CRM guarda el canal del primer contacto.
 
 Las recomendaciones usan reglas de negocio transparentes (analítica prescriptiva básica). No hay un modelo predictivo entrenado; la predicción de churn queda como fase futura (CRISP-DM).
 
@@ -29,6 +40,7 @@ Las recomendaciones usan reglas de negocio transparentes (analítica prescriptiv
 | Inicio | Qué hace el sistema, recomendaciones principales y guía de demostración |
 | BI de la startup | Ingresos SaaS, margen, CAC, churn, LTV/CAC, embudo, NPS, FCR y comparación con metas |
 | Recomendaciones | Hallazgos, acciones, responsables, clientes en riesgo, pruebas estancadas y activadas sin pago |
+| Diagnóstico (drill-down) | Del KPI que no gusta a la causa principal: KPI vs meta → desglose por canal o categoría → registros concretos → Pareto de causas → acción y responsable |
 | CRM transaccional | Prospectos, prueba, activación, conversión y cancelación |
 | ETL y Data Warehouse | Carga incremental, conciliación, bitácora, explorador de tablas y exportación |
 | Modelo y técnicas | Esquema en estrella, granularidad y técnicas de análisis |
@@ -75,7 +87,7 @@ Cubren la carga inicial, el candado de pago, el aislamiento por PYME, el stock, 
 
 ## Datos
 
-Son 100 % ficticios (semilla 85): 120 PYMEs, seis meses de historia, 760 pedidos, 204 registros financieros, 127 tickets y 127 encuestas. La app genera los datos en memoria al abrir cada sesión, con fechas relativas al día actual (hora de Lima), y los cambios se pierden al reiniciar. La carpeta `data/` guarda un corte en CSV para inspección, más `recomendaciones.csv` y `manifest.json`. Para regenerarlo usa `python export_data.py`.
+Son 100 % ficticios pero con comportamiento realista (semilla 9): la startup lanzó hace seis meses y suma unos 270 prospectos de librerías, bazares y papelerías de 10 distritos de Lima, tres planes (Básico S/ 49, Plus S/ 79 y Pro S/ 99), canales con distinto desempeño (Referidos barato, Instagram caro y con baja activación), bajas con motivo, tickets por categoría y encuestas NPS. Al corte de noviembre de 2026: 71 PYMEs facturadas, S/ 4,749 de ingreso SaaS, ~1,400 pedidos de muestra (telemetría), 182 tickets y 114 encuestas en seis meses. Los meses cerrados dan siempre las mismas cifras; la app genera los datos en memoria al abrir cada sesión, con fechas relativas al día actual (hora de Lima), y los cambios se pierden al reiniciar. Los nombres de negocios son inventados. La carpeta `data/` guarda un corte en CSV para inspección, más `recomendaciones.csv` y `manifest.json`. Para regenerarlo usa `python export_data.py`.
 
 ## Arquitectura
 

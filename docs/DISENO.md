@@ -11,7 +11,7 @@
 
 ## Tablas y granularidad
 
-`oltp_pyme`: una PYME; id, nombre, rubro, distrito, canal y fechas de ciclo. `oltp_producto`: producto y precio. `oltp_stock`: PYME/producto y stock disponible. `oltp_pedido`: un pedido de un producto, cantidad, monto, canal, zona, estado, pago confirmado, método, despacho, entrega y plazo. Pago/logística se simulan como campos de pedido, no sistemas externos. `oltp_facturacion`: PYME/mes, ingreso y costo directo. `oltp_marketing`: mes/canal, costo. `oltp_ticket`: ticket, respuesta en minutos, resolución al primer contacto (0/1). `oltp_encuesta`: encuesta, puntuación 0–10. `cambios`: secuencia, tipo, entidad, fecha y acción.
+`oltp_pyme`: una PYME; id, nombre, rubro, distrito, canal, huella de captura (UTM o código), fechas de ciclo y motivo de baja. `oltp_producto`: producto y precio. `oltp_stock`: PYME/producto y stock disponible. `oltp_pedido`: un pedido de un producto, cantidad, monto, canal, zona, estado, pago confirmado, método, despacho, entrega y plazo. Pago/logística se simulan como campos de pedido, no sistemas externos. `oltp_facturacion`: PYME/mes, ingreso y costo directo. `oltp_marketing`: mes/canal, costo. `oltp_ticket`: ticket, respuesta en minutos, resolución al primer contacto (0/1) y categoría (causa). `oltp_encuesta`: encuesta, puntuación 0–10. `cambios`: secuencia, tipo, entidad, fecha y acción.
 
 Dimensiones: `dim_tiempo` (fecha, mes, año, temporada), `dim_pyme` (id, nombre, rubro, distrito, captación), `dim_canal`, `dim_pago`, `dim_zona`, `dim_estado` (id y nombre). `fact_pedidos` usa las seis dimensiones, más producto, cantidad, monto, cobrado, segundos de validación, flag de despacho sin pago, flag puntual y flag entregado. `fact_crm`: PYME y fechas de ciclo. `fact_finanzas`: PYME/mes, ingreso y costo. `fact_marketing`, `fact_tickets`, `fact_encuestas` mantienen el grano de origen. `fact_eventos`: cambio por secuencia; bitácora `etl_log`: ejecución, corte de secuencia, conteos.
 
@@ -63,3 +63,8 @@ Descriptiva: KPIs y series temporales. Diagnóstica: comparación por canales, c
 | Perales-Domínguez et al. (2024) | Comparar metodologías de BI y justificar HEFESTO |
 | UNI-FIIS (s. f.), caso HEFESTO en una pyme | Ejemplo de aplicación del curso |
 | Loza Sánchez et al. (2026a, b, c) | Modelo de negocio: precios, supuestos S/ 64 y S/ 32, canales y metas |
+
+
+## Diagnóstico drill-down
+
+`engine.diagnostico(db, indicador, mes, historico)` baja en cuatro niveles: KPI frente a meta → desglose por dimensión (canal de captación o categoría de ticket) → registros concretos (prospectos, clientes dados de baja, detractores, tickets) → Pareto de causas con la causa principal y la acción. Indicadores: CAC por canal, activación ≤ 7 días, churn, NPS y FCR.

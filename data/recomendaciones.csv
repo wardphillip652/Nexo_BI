@@ -1,11 +1,11 @@
 ﻿prioridad,objetivo,area,indicador,hallazgo,recomendacion,responsable
-Alta,O3 Rentabilidad,Finanzas,Punto de equilibrio,"59 PYMEs facturadas; se necesitan 250 para cubrir S/ 8,000 de costo fijo (resultado del mes −S/ 6,112). Al ritmo neto del mes (+11 PYMEs) tomaría unos 18 meses.","Crecer por los canales de menor CAC, reducir churn y revisar costos fijos antes de bajar precios.",Dirección / Finanzas
-Media,O1 Captación,Canales,CAC por canal,"Referidos: S/ 461 invertidos sin nuevas PYMEs de pago (mes en curso, corte al 2026-12-12).",Pausar o reducir la inversión en Referidos y reasignarla hacia TikTok (CAC S/ 51).,Comercial
-Media,O2 Retención,Satisfacción,NPS,NPS 45.8 con 24 encuestas (meta 50).,Llamar a los detractores (0–6) en 48 h y llevar sus causas al backlog de producto.,Soporte / Producto
-Media,O4 Calidad,Soporte,FCR y primera respuesta,FCR 79.2 % (meta 80 %); primera respuesta 31 min (meta < 15 min) en 24 tickets.,Crear guías rápidas para las consultas repetidas y reforzar el turno de mayor demanda.,Soporte
-Media,O4 Calidad,Adopción,PYMEs sin uso,6 clientes de pago no registraron pedidos en los últimos 30 días.,Ofrecer capacitación de uso: un cliente que no usa el ERP es el próximo en cancelar.,Producto / Soporte
-Baja,O1 Captación,Ventas,Conversión a pago,10 PYMEs activadas todavía no pagan.,Incluirlas en la agenda comercial de la semana.,Comercial
-En meta,O1 Captación,Onboarding,Activación ≤ 7 días,Activación 75 % (meta 75 %).,Mantener el proceso de onboarding actual.,Producto
-En meta,O2 Retención,Clientes,Churn mensual,Churn 0.0 % (meta ≤ 4 %): 0 bajas de 48 clientes. 6 cuentas activas con riesgo alto.,Mantener el seguimiento mensual de cuentas en riesgo.,Comercial / CRM
+Alta,O3 Rentabilidad,Finanzas,Punto de equilibrio,"76 PYMEs facturadas; con un margen de S/ 35 por PYME se necesitan 229 para cubrir S/ 8,000 de costo fijo (resultado del mes −S/ 5,328). Al ritmo neto del mes (+7 PYMEs) tomaría unos 22 meses.","Crecer por los canales de menor CAC, reducir churn y revisar costos fijos antes de bajar precios.",Dirección / Finanzas
+Media,O1 Captación,Canales,CAC por canal,"Instagram tiene el CAC más alto (S/ 1,146); Referidos el más bajo (S/ 105). Meta: S/ 200.",Mover parte del presupuesto de Instagram a Referidos y revisar el mensaje de Instagram.,Comercial
+Media,O1 Captación,Ventas,Conversión a pago,Conversión de la cohorte 33 % (meta 60 %). 17 PYMEs usan el ERP pero no pagan.,Seguimiento comercial a las PYMEs activadas sin pago con una oferta de primer mes.,Comercial
+Media,O4 Calidad,Soporte,FCR y primera respuesta,FCR 74.1 % (meta 80 %); primera respuesta 20 min (meta < 15 min) en 27 tickets.,Crear guías rápidas para las consultas repetidas y reforzar el turno de mayor demanda.,Soporte
+Media,O4 Calidad,Adopción,PYMEs sin uso,4 clientes de pago no registraron pedidos en los últimos 30 días.,Ofrecer capacitación de uso: un cliente que no usa el ERP es el próximo en cancelar.,Producto / Soporte
+En meta,O1 Captación,Onboarding,Activación ≤ 7 días,Activación 100 % (meta 75 %).,Mantener el proceso de onboarding actual.,Producto
+En meta,O2 Retención,Clientes,Churn mensual,Churn 1.5 % (meta ≤ 4 %): 1 bajas de 68 clientes. 6 cuentas activas con riesgo alto.,Mantener el seguimiento mensual de cuentas en riesgo.,Comercial / CRM
+En meta,O3 Rentabilidad,Finanzas,LTV/CAC,"LTV/CAC 7.74 (meta 4.0); LTV S/ 2,391, CAC S/ 309.",Hay margen para escalar la captación de forma controlada.,Dirección / Finanzas
 En meta,O4 Calidad,Producto,Despachos sin pago,0 despachos sin cobro previo: el candado del ERP cumple la propuesta de valor.,Mantener la regla de bloqueo y su prueba automática.,Producto
-Sin datos,O3 Rentabilidad,Finanzas,LTV/CAC,LTV/CAC no estimable en el mes (churn cero o sin conversiones).,Evaluar con un periodo más largo antes de decidir inversión.,Finanzas
+Sin datos,O2 Retención,Satisfacción,NPS,No hay encuestas en el mes.,Enviar la encuesta NPS a los clientes activos.,Soporte

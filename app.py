@@ -92,7 +92,29 @@ def bar(data: pd.DataFrame, x: str, y: str, title: str) -> None:
     st.plotly_chart(style_fig(fig), width="stretch")
 
 
-def table(data: pd.DataFrame) -> None:
+NOMBRES = {
+    "id": "ID", "pyme": "PYME", "nombre": "Nombre", "fcr_pct": "FCR %", "minutos_promedio": "Minutos promedio",
+    "no_resueltos": "Con recontacto", "activacion_pct": "Activación %", "pruebas_maduras": "Pruebas maduras",
+    "activadas_7d": "Activadas ≤ 7 d", "ultimo_ticket": "Último ticket", "ultimo_pedido": "Último pedido",
+    "ultimo_nps": "Último NPS", "motivo_baja": "Motivo de baja", "sin_uso_30d": "Sin uso 30 d",
+    "tickets_no_resueltos": "Tickets sin resolver", "etapa_alcanzada": "Etapa alcanzada", "dias_en_prueba": "Días en prueba",
+    "activacion": "Activación", "conversion": "Conversión", "cac": "CAC (S/)", "gasto": "Gasto (S/)",
+    "nps": "NPS", "puntuacion": "Puntuación", "canal": "Canal", "categoria": "Categoría", "captura": "Captura del canal",
+    "plan": "Plan", "alta": "Alta", "prueba": "Prueba", "baja": "Baja", "distrito": "Distrito", "rubro": "Rubro",
+    "pct": "%", "pct_acumulado": "% acumulado", "causa": "Causa", "casos": "Casos", "accion": "Acción sugerida",
+}
+
+
+def table(data: pd.DataFrame, raw: bool = False) -> None:
+    """Tabla con encabezados legibles, decimales redondeados y vacíos como «—»."""
+    if not raw and not data.empty:
+        data = data.copy()
+        for c in data.columns:
+            if pd.api.types.is_float_dtype(data[c]):
+                data[c] = data[c].round(1)
+        data = data.astype(object).where(data.notna(), "—")
+        data.columns = [NOMBRES.get(c, c[:1].upper() + c[1:].replace("_", " ")) if c.islower() or "_" in c else c
+                        for c in data.columns]
     st.dataframe(data, width="stretch", hide_index=True)
 
 
@@ -123,8 +145,8 @@ def estado(valor, meta, menor_es_mejor: bool = False) -> str:
 
 
 def month_selector(key: str) -> str:
-    months = [e.month(i) for i in range(-5, 1)]
-    return st.selectbox("Mes de análisis", months, index=len(months) - 1, key=key,
+    months = [e.month(i) for i in range(-6, 1)]
+    return st.selectbox("Mes de análisis", months, index=len(months) - 2, key=key,
                         format_func=lambda m: f"{m} (en curso)" if m == e.month() else m)
 
 
@@ -135,6 +157,7 @@ PAGES = [
     "Inicio",
     "BI de la startup",
     "Recomendaciones",
+    "Diagnóstico (drill-down)",
     "CRM transaccional",
     "ETL y Data Warehouse",
     "Modelo y técnicas",
@@ -178,18 +201,21 @@ if page == "Inicio":
         ("1 · Examina", "CRM, facturación SaaS, marketing, soporte/encuestas y telemetría del ERP."),
         ("2 · Integra", "ETL incremental: valida, concilia y carga dimensiones y hechos sin duplicar."),
         ("3 · Mide", "CAC, activación, conversión, churn, NPS, FCR, margen, LTV/CAC y punto de equilibrio."),
-        ("4 · Recomienda", "Compara cada KPI con su meta y propone qué hacer, quién y a qué clientes."),
+        ("4 · Recomienda", "Compara cada KPI con su meta, baja al detalle (drill-down) hasta la causa principal "
+                           "y propone qué hacer, quién y a qué clientes."),
     ]
     for col, (title, text) in zip(st.columns(4), steps):
         with col.container(border=True):
             st.markdown(f"**{title}**")
             st.write(text)
 
-    recs = e.recomendaciones(db)
-    k = e.kpis(db)
+    mc = e.ultimo_cerrado()
+    recs = e.recomendaciones(db, mc)
+    k = e.kpis(db, mc)
+    st.caption(f"Resumen del último mes cerrado: {mc}.")
     metric_row([
-        ("PYMEs facturadas (mes)", k["facturadas"]),
-        ("Ingreso SaaS (mes)", money(k["ingreso"])),
+        ("PYMEs facturadas", k["facturadas"]),
+        ("Ingreso SaaS", money(k["ingreso"])),
         ("Acciones de prioridad alta", sum(r["prioridad"] == "Alta" for r in recs)),
         ("Cambios pendientes de ETL", e.pending(db)),
     ])
@@ -366,28 +392,102 @@ elif page == "Recomendaciones":
 
 
 # ---------------------------------------------------------------------------
+# Diagnóstico drill-down
+# ---------------------------------------------------------------------------
+elif page == "Diagnóstico (drill-down)":
+    hero("Diagnóstico · del KPI a la causa principal",
+         "Cuando un indicador no gusta, el BI baja de nivel hasta el cliente, el ticket o el prospecto concreto.")
+    st.markdown("**Ruta del análisis:** ① KPI frente a su meta → ② desglose por dimensión (canal, categoría) → "
+                "③ registros concretos → ④ causa principal (Pareto) → ⑤ acción y responsable.")
+    c1, c2, c3 = st.columns([2, 1, 1])
+    ind = c1.selectbox("Indicador que no gusta", e.DIAGNOSTICOS, index=e.DIAGNOSTICOS.index("FCR (soporte)"),
+                       key="diag_ind")
+    with c2:
+        m = month_selector("diag_mes")
+    alcance = c3.radio("Casos a revisar", ["6 meses hasta el mes elegido", "Solo el mes"], key="diag_alc",
+                       help="El mes puede tener pocos casos; seis meses dan una causa más confiable.")
+    d = e.diagnostico(db, ind, m, historico=alcance != "Solo el mes")
+
+    def fmt(v):
+        if v is None:
+            return "—"
+        return money(v) if d["formato"] == "soles" else f"{v:.1f} %" if d["formato"] == "%" else f"{v:.1f}"
+
+    st.subheader("① KPI frente a la meta")
+    estado_txt = "Sin datos" if d["cumple"] is None else "✅ En meta" if d["cumple"] else "⚠️ Fuera de meta"
+    metric_row([(f"{ind} · {d['mes']}", fmt(d["valor"])), ("Meta a 12 meses", fmt(d["meta"])), ("Estado", estado_txt)])
+    if d["cumple"]:
+        st.info("El promedio está en meta, pero el desglose puede esconder un segmento con problemas.")
+
+    st.subheader(f"② Desglose por {d['dimension'].lower()} · {d['alcance']}")
+    des = pd.DataFrame(d["desglose"])
+    if des.empty:
+        st.info("No hay datos en este alcance.")
+    else:
+        table(des)
+        if d["foco_texto"]:
+            st.warning(f"**Foco:** {d['foco_texto']}")
+
+    st.subheader("③ Registros concretos")
+    reg = pd.DataFrame(d["registros"])
+    if reg.empty:
+        st.success("No hay casos que revisar en este alcance.")
+    else:
+        st.caption(f"{len(reg)} casos: clientes, prospectos o tickets sobre los que se puede actuar.")
+        table(reg)
+        download(reg, f"drilldown_{ind.split()[0].lower()}_{d['mes']}.csv")
+
+    st.subheader("④ Causa principal (Pareto)")
+    cau = pd.DataFrame(d["causas"])
+    if cau.empty:
+        st.info("Sin causas registradas.")
+    else:
+        fig = px.bar(cau, x="causa", y="casos", text="pct", title="Casos por causa (% del total)",
+                     color_discrete_sequence=[PRIMARY])
+        fig.update_traces(texttemplate="%{text:.0f} %", textposition="outside")
+        st.plotly_chart(style_fig(fig), width="stretch")
+        st.error(f"**Causa principal:** {d['causa_principal']} "
+                 f"({d['causas'][0]['casos']} de {sum(c['casos'] for c in d['causas'])} casos).")
+
+    st.subheader("⑤ Acción recomendada")
+    if d["accion"]:
+        st.success(f"➡️ {d['accion']}  \n**Responsable:** {d['responsable']}. "
+                   "Después de actuar, volver a medir el mismo KPI y segmento para comprobar el efecto.")
+    st.caption("Reglas transparentes sobre el Data Warehouse; no es un modelo entrenado. La causa principal indica "
+               "dónde mirar primero, no prueba causalidad.")
+
+
+# ---------------------------------------------------------------------------
 # CRM transaccional
 # ---------------------------------------------------------------------------
 elif page == "CRM transaccional":
     hero("CRM · Nuestra startup", "Registra prospectos y su ciclo: prueba, activación, pago y cancelación.")
     with st.form("lead"):
         name = st.text_input("Nombre de la PYME")
-        channel = st.selectbox("Canal de captación", e.ACQ)
+        channel = st.selectbox("Canal de captación (¿Cómo nos conociste?)", e.ACQ)
         zone = st.selectbox("Distrito", e.ZONES)
+        plan = st.selectbox("Plan de interés", list(e.PLANES),
+                            format_func=lambda p: f"{p} · S/ {e.PLANES[p][0]} al mes")
+        st.caption("En producción el canal llega solo: UTM del enlace (Instagram, TikTok), código de referido o "
+                   "código de convenio del gremio. La pregunta del formulario es el respaldo si no hay huella.")
         submit = st.form_submit_button("Registrar prospecto", type="primary")
     if submit:
-        action(e.lead, db, name, channel, zone)
+        action(e.lead, db, name, channel, zone, e.CAPTURA[channel], plan)
 
-    clientes = df("SELECT id, nombre, canal, alta, prueba, activacion, conversion, baja FROM oltp_pyme ORDER BY id DESC")
+    clientes = df("SELECT id, nombre, distrito, canal, plan, captura, alta, prueba, activacion, conversion, baja, motivo_baja "
+                  "FROM oltp_pyme ORDER BY id DESC")
     table(clientes)
     lookup = dict(zip(clientes.id, clientes.nombre))
     c1, c2 = st.columns(2)
     pid = c1.selectbox("Cliente", list(lookup), format_func=lambda i: f"#{i} · {lookup[i]}")
     etapa = c2.selectbox("Acción", ["Iniciar prueba", "Activar", "Convertir a pago", "Cancelar suscripción"])
+    motivo = None
+    if etapa == "Cancelar suscripción":
+        motivo = st.selectbox("Motivo de baja (necesario para el diagnóstico)", e.MOTIVOS_BAJA)
     if st.button("Registrar etapa", type="primary"):
-        action(e.crm_action, db, int(pid), etapa)
-    st.caption(f"Escenario: ingreso promedio S/ {e.INGRESO_PYME} y costo directo S/ {e.COSTO_PYME} por mes "
-               "facturado (plan base S/ 49 + adicionales). Una baja conserva los ingresos ya devengados.")
+        action(e.crm_action, db, int(pid), etapa, motivo)
+    st.caption("Planes: Básico S/ 49, Plus S/ 79 y Pro S/ 99 al mes; el costo directo (nube, facturación "
+               "electrónica, pasarela y soporte) es S/ 24, S/ 38 y S/ 46. Una baja conserva los ingresos ya devengados.")
 
 
 # ---------------------------------------------------------------------------
@@ -425,7 +525,7 @@ elif page == "ETL y Data Warehouse":
     t = st.selectbox("Tabla física", names, index=names.index("fact_pedidos"))
     data = df(f'SELECT * FROM "{t}"')
     st.caption(f"{len(data)} registros · vista de las primeras 200 filas")
-    table(data.head(200))
+    table(data.head(200), raw=True)
     download(data, f"{t}.csv")
     st.download_button("Exportar base SQLite completa", db.serialize(), "nexo_bi.sqlite", "application/octet-stream")
     st.caption("Historial acumulable: eventos por secuencia, cortes financieros por PYME y mes, y hechos por pedido. "
@@ -488,6 +588,22 @@ elif page == "Fuentes y referencias":
          "Uso del producto (adopción) y cumplimiento del candado", "Cada 15 min (propuesto)"],
     ], columns=["Fuente", "Qué datos aporta", "Para qué se usa", "Frecuencia"]))
     st.caption("En el prototipo todas las fuentes son simuladas con datos sintéticos (semilla 85).")
+
+    st.subheader("¿Cómo se captura la información? (y cómo sabemos el canal)")
+    table(pd.DataFrame([
+        ["Instagram / TikTok", "Enlace con UTM (utm_source, utm_campaign) en el anuncio o la bio",
+         "La landing lee la UTM y la guarda en el registro del prospecto"],
+        ["Referidos", "Código de referido del cliente que recomienda", "Se ingresa al registrarse; vincula a ambos"],
+        ["Gremios", "Código de convenio del gremio", "Se ingresa al registrarse; aplica el descuento del convenio"],
+        ["Sin huella", "Pregunta obligatoria «¿Cómo nos conociste?»", "Respaldo cuando no hay UTM ni código"],
+        ["Facturación SaaS", "Cobro de la suscripción (pasarela y comprobante)", "Exportación diaria por API/CSV"],
+        ["Soporte y NPS", "Ticket en la mesa de ayuda (con categoría) y encuesta dentro del ERP",
+         "API diaria; la categoría permite llegar a la causa"],
+        ["ERP / telemetría", "Eventos de uso que el propio ERP registra (pedido, pago, despacho)",
+         "Bitácora de cambios leída cada 15 min"],
+    ], columns=["Fuente / canal", "Cómo se captura", "Cómo llega al BI"]))
+    st.caption("Atribución al primer contacto: el canal del primer registro queda fijo en el CRM y alimenta "
+               "dim_canal_captacion; así el CAC y la conversión se calculan por canal.")
 
     st.subheader("Referencias bibliográficas y su uso")
     table(pd.DataFrame([
