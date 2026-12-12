@@ -8,3 +8,4 @@ venv/
 *.db
 .pytest_cache/
 .DS_Store
+.venv*/
