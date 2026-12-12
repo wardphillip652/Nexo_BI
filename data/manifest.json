@@ -1,0 +1,31 @@
+{
+  "datos": "sintéticos",
+  "semilla": 85,
+  "fecha_corte": "2026-12-12",
+  "registros": {
+    "cambios": 880,
+    "dim_canal": 2,
+    "dim_estado": 4,
+    "dim_pago": 4,
+    "dim_pyme": 120,
+    "dim_tiempo": 165,
+    "dim_zona": 5,
+    "etl_log": 1,
+    "fact_crm": 120,
+    "fact_encuestas": 127,
+    "fact_eventos": 880,
+    "fact_finanzas": 204,
+    "fact_marketing": 24,
+    "fact_pedidos": 760,
+    "fact_tickets": 127,
+    "oltp_encuesta": 127,
+    "oltp_facturacion": 204,
+    "oltp_marketing": 24,
+    "oltp_pedido": 760,
+    "oltp_producto": 5,
+    "oltp_pyme": 120,
+    "oltp_stock": 600,
+    "oltp_ticket": 127
+  },
+  "recomendaciones": 10
+}

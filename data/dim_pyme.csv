@@ -1,0 +1,121 @@
+﻿id,nombre,rubro,distrito,canal_captacion
+1,Librería de Carmen,Librería,San Miguel,Instagram
+2,PYME 002,Comercio,Los Olivos,Gremios
+3,PYME 003,Librería,San Isidro,TikTok
+4,PYME 004,Papelería,Surco,Referidos
+5,PYME 005,Comercio,Lima,Instagram
+6,PYME 006,Librería,San Miguel,Gremios
+7,PYME 007,Papelería,Los Olivos,TikTok
+8,PYME 008,Comercio,San Isidro,Referidos
+9,PYME 009,Librería,Surco,Instagram
+10,PYME 010,Papelería,Lima,Gremios
+11,PYME 011,Comercio,San Miguel,TikTok
+12,PYME 012,Librería,Los Olivos,Referidos
+13,PYME 013,Papelería,San Isidro,Instagram
+14,PYME 014,Comercio,Surco,Gremios
+15,PYME 015,Librería,Lima,TikTok
+16,PYME 016,Papelería,San Miguel,Referidos
+17,PYME 017,Comercio,Los Olivos,Instagram
+18,PYME 018,Librería,San Isidro,Gremios
+19,PYME 019,Papelería,Surco,TikTok
+20,PYME 020,Comercio,Lima,Referidos
+21,PYME 021,Librería,San Miguel,Instagram
+22,PYME 022,Papelería,Los Olivos,Gremios
+23,PYME 023,Comercio,San Isidro,TikTok
+24,PYME 024,Librería,Surco,Referidos
+25,PYME 025,Papelería,Lima,Instagram
+26,PYME 026,Comercio,San Miguel,Gremios
+27,PYME 027,Librería,Los Olivos,TikTok
+28,PYME 028,Papelería,San Isidro,Referidos
+29,PYME 029,Comercio,Surco,Instagram
+30,PYME 030,Librería,Lima,Gremios
+31,PYME 031,Papelería,San Miguel,TikTok
+32,PYME 032,Comercio,Los Olivos,Referidos
+33,PYME 033,Librería,San Isidro,Instagram
+34,PYME 034,Papelería,Surco,Gremios
+35,PYME 035,Comercio,Lima,TikTok
+36,PYME 036,Librería,San Miguel,Referidos
+37,PYME 037,Papelería,Los Olivos,Instagram
+38,PYME 038,Comercio,San Isidro,Gremios
+39,PYME 039,Librería,Surco,TikTok
+40,PYME 040,Papelería,Lima,Referidos
+41,PYME 041,Comercio,San Miguel,Instagram
+42,PYME 042,Librería,Los Olivos,Gremios
+43,PYME 043,Papelería,San Isidro,TikTok
+44,PYME 044,Comercio,Surco,Referidos
+45,PYME 045,Librería,Lima,Instagram
+46,PYME 046,Papelería,San Miguel,Gremios
+47,PYME 047,Comercio,Los Olivos,TikTok
+48,PYME 048,Librería,San Isidro,Referidos
+49,PYME 049,Papelería,Surco,Instagram
+50,PYME 050,Comercio,Lima,Gremios
+51,PYME 051,Librería,San Miguel,TikTok
+52,PYME 052,Papelería,Los Olivos,Referidos
+53,PYME 053,Comercio,San Isidro,Instagram
+54,PYME 054,Librería,Surco,Gremios
+55,PYME 055,Papelería,Lima,TikTok
+56,PYME 056,Comercio,San Miguel,Referidos
+57,PYME 057,Librería,Los Olivos,Instagram
+58,PYME 058,Papelería,San Isidro,Gremios
+59,PYME 059,Comercio,Surco,TikTok
+60,PYME 060,Librería,Lima,Referidos
+61,PYME 061,Papelería,San Miguel,Instagram
+62,PYME 062,Comercio,Los Olivos,Gremios
+63,PYME 063,Librería,San Isidro,TikTok
+64,PYME 064,Papelería,Surco,Referidos
+65,PYME 065,Comercio,Lima,Instagram
+66,PYME 066,Librería,San Miguel,Gremios
+67,PYME 067,Papelería,Los Olivos,TikTok
+68,PYME 068,Comercio,San Isidro,Referidos
+69,PYME 069,Librería,Surco,Instagram
+70,PYME 070,Papelería,Lima,Gremios
+71,PYME 071,Comercio,San Miguel,TikTok
+72,PYME 072,Librería,Los Olivos,Referidos
+73,PYME 073,Papelería,San Isidro,Instagram
+74,PYME 074,Comercio,Surco,Gremios
+75,PYME 075,Librería,Lima,TikTok
+76,PYME 076,Papelería,San Miguel,Referidos
+77,PYME 077,Comercio,Los Olivos,Instagram
+78,PYME 078,Librería,San Isidro,Gremios
+79,PYME 079,Papelería,Surco,TikTok
+80,PYME 080,Comercio,Lima,Referidos
+81,PYME 081,Librería,San Miguel,Instagram
+82,PYME 082,Papelería,Los Olivos,Gremios
+83,PYME 083,Comercio,San Isidro,TikTok
+84,PYME 084,Librería,Surco,Referidos
+85,PYME 085,Papelería,Lima,Instagram
+86,PYME 086,Comercio,San Miguel,Gremios
+87,PYME 087,Librería,Los Olivos,TikTok
+88,PYME 088,Papelería,San Isidro,Referidos
+89,PYME 089,Comercio,Surco,Instagram
+90,PYME 090,Librería,Lima,Gremios
+91,PYME 091,Papelería,San Miguel,TikTok
+92,PYME 092,Comercio,Los Olivos,Referidos
+93,PYME 093,Librería,San Isidro,Instagram
+94,PYME 094,Papelería,Surco,Gremios
+95,PYME 095,Comercio,Lima,TikTok
+96,PYME 096,Librería,San Miguel,Referidos
+97,PYME 097,Papelería,Los Olivos,Instagram
+98,PYME 098,Comercio,San Isidro,Gremios
+99,PYME 099,Librería,Surco,TikTok
+100,PYME 100,Papelería,Lima,Referidos
+101,PYME 101,Comercio,San Miguel,Instagram
+102,PYME 102,Librería,Los Olivos,Gremios
+103,PYME 103,Papelería,San Isidro,TikTok
+104,PYME 104,Comercio,Surco,Referidos
+105,PYME 105,Librería,Lima,Instagram
+106,PYME 106,Papelería,San Miguel,Gremios
+107,PYME 107,Comercio,Los Olivos,TikTok
+108,PYME 108,Librería,San Isidro,Referidos
+109,PYME 109,Papelería,Surco,Instagram
+110,PYME 110,Comercio,Lima,Gremios
+111,PYME 111,Librería,San Miguel,TikTok
+112,PYME 112,Papelería,Los Olivos,Referidos
+113,PYME 113,Comercio,San Isidro,Instagram
+114,PYME 114,Librería,Surco,Gremios
+115,PYME 115,Papelería,Lima,TikTok
+116,PYME 116,Comercio,San Miguel,Referidos
+117,PYME 117,Librería,Los Olivos,Instagram
+118,PYME 118,Papelería,San Isidro,Gremios
+119,PYME 119,Comercio,Surco,TikTok
+120,PYME 120,Librería,Lima,Referidos
