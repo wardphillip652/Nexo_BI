@@ -33,19 +33,20 @@ Ejemplos de recomendaciones que genera con los datos de demostración:
 
 Las recomendaciones usan reglas de negocio transparentes (analítica prescriptiva básica). No hay un modelo predictivo entrenado; la predicción de churn queda como fase futura (CRISP-DM).
 
-## Módulos
+## Módulos (en el orden de la demo)
 
-| Módulo | Contenido |
-|---|---|
-| Inicio | Qué hace el sistema, recomendaciones principales y guía de demostración |
-| BI de la startup | Ingresos SaaS, margen, CAC, churn, LTV/CAC, embudo, NPS, FCR y comparación con metas |
-| Recomendaciones | Hallazgos, acciones, responsables, clientes en riesgo, pruebas estancadas y activadas sin pago |
-| Diagnóstico (drill-down) | Del KPI que no gusta a la causa principal: KPI vs meta → desglose por canal o categoría → registros concretos → Pareto de causas → acción y responsable |
-| CRM transaccional | Prospectos, prueba, activación, conversión y cancelación |
-| ETL y Data Warehouse | Carga incremental, conciliación, bitácora, explorador de tablas y exportación |
-| Modelo y técnicas | Esquema en estrella, granularidad y técnicas de análisis |
-| Fuentes y referencias | Para qué se usa cada fuente de datos y cada referencia bibliográfica |
-| ERP / BI de la PYME (auxiliares) | Pedidos con candado de pago; generan la telemetría de uso que examina el BI |
+| Grupo | Módulo | Qué muestra |
+|---|---|---|
+| Presentar | Resumen ejecutivo | Titular del mes, ingreso, margen, camino al equilibrio, semáforo de 6 KPIs, alertas prioritarias y clientes a llamar |
+| Analizar | Tablero de la startup | Pestañas de finanzas, captación, retención y calidad con gráficos frente a metas |
+| Analizar | Recomendaciones | Acciones por prioridad y responsable, clientes en riesgo, pruebas estancadas y activadas sin pago |
+| Analizar | Diagnóstico drill-down | KPI vs meta → desglose → registros concretos → Pareto con la causa principal → acción |
+| Datos | CRM y captación | Cartera por etapa, registro de prospectos con canal y plan, cambio de etapa y motivo de baja |
+| Datos | ETL y Data Warehouse | Flujo de la carga, conciliación, bitácora y explorador de tablas |
+| Datos | Modelo, fuentes y técnicas | Modelo dimensional, fuentes y captura, técnicas y referencias |
+| Producto (auxiliar) | ERP y BI de la PYME | Pedidos con candado de pago: generan la telemetría que examina el BI |
+
+El mes de análisis se elige una sola vez en el menú lateral (por defecto, el último mes cerrado).
 
 ## Ejecutar en tu computadora
 
